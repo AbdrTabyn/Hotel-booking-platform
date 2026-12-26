@@ -1,0 +1,35 @@
+{
+    "_id": {
+        "$oid": "507f1f77bcf86cd799439014"
+    },
+    "guestId": {
+        "$oid": "507f1f77bcf86cd799439013"
+    },
+    "hotelId": {
+        "$oid": "507f1f77bcf86cd799439011"
+    },
+    "roomId": {
+        "$oid": "507f1f77bcf86cd799439012"
+    },
+    "checkIn": {
+        "$date": "2026-12-18T14:00:00Z"
+    },
+    "checkOut": {
+        "$date": "2026-12-23T12:00:00Z"
+    },
+    "totalPrice": {
+        "$numberDecimal": "125000.00"
+    },
+    "currency": "KZT",
+    "status": "completed",
+    "createdAt": {
+        "$date": "2026-12-05T10:30:00Z"
+    },
+    "snapshot": {
+        "hotelName": "Astana Grand Hotel",
+        "roomNumber": "205",
+        "pricePerNight": {
+            "$numberDecimal": "25000.00"
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "_id": {
+        "$oid": "507f1f77bcf86cd799439011"
+    },
+    "name": "Astana Grand Hotel",
+    "city": "Astana",
+    "description": "Modern hotel located in the city center.",
+    "address": {
+        "street": "25 Dostyk Street",
+        "postalCode": "010000",
+        "country": "Kazakhstan"
+    },
+    "amenities": [
+        "Wi-Fi",
+        "Parking",
+        "Restaurant",
+        "Swimming Pool",
+        "Gym"
+    ],
+    "ratingAvg": {
+        "$numberDouble": "5.0"
+    },
+    "ratingCount": 1,
+    "recentReviews": [
+        {
+            "reviewId": {
+                "$oid": "507f1f77bcf86cd799439015"
+            },
+            "rating": 5,
+            "comment": "Excellent service and comfortable room.",
+            "createdAt": {
+                "$date": "2026-12-24T10:00:00Z"
+            }
+        }
+    ]
+}

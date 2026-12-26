@@ -1,0 +1,22 @@
+{
+    "_id": {
+        "$oid": "507f1f77bcf86cd799439012"
+    },
+    "hotelId": {
+        "$oid": "507f1f77bcf86cd799439011"
+    },
+    "roomNumber": "205",
+    "type": "deluxe",
+    "pricePerNight": {
+        "$numberDecimal": "25000.00"
+    },
+    "capacity": 2,
+    "status": "active",
+    "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "TV",
+        "Private Bathroom",
+        "Mini Bar"
+    ]
+}

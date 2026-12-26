@@ -1,0 +1,19 @@
+{
+    "_id": {
+        "$oid": "507f1f77bcf86cd799439015"
+    },
+    "hotelId": {
+        "$oid": "507f1f77bcf86cd799439011"
+    },
+    "guestId": {
+        "$oid": "507f1f77bcf86cd799439013"
+    },
+    "bookingId": {
+        "$oid": "507f1f77bcf86cd799439014"
+    },
+    "rating": 5,
+    "comment": "Excellent service and comfortable room.",
+    "createdAt": {
+        "$date": "2026-12-24T10:00:00Z"
+    }
+}
