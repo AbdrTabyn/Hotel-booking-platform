@@ -1,0 +1,237 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="XLWcKOScqzBvwBByJtvz">
+    <mxGraphModel dx="1610" dy="1846" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;%%{init: {\&quot;theme\&quot;:\&quot;base\&quot;,\&quot;themeVariables\&quot;:{\&quot;background\&quot;:\&quot;#ffffff\&quot;,\&quot;lineColor\&quot;:\&quot;#334155\&quot;,\&quot;primaryTextColor\&quot;:\&quot;#111827\&quot;},\&quot;flowchart\&quot;:{\&quot;nodeSpacing\&quot;:70,\&quot;rankSpacing\&quot;:100,\&quot;htmlLabels\&quot;:true}}}%%\nflowchart LR\n\n    subgraph H[\&quot;hotels collection\&quot;]\n        direction TB\n        H1[\&quot;_id: ObjectId&lt;br/&gt;name: String&lt;br/&gt;city: String&lt;br/&gt;description: String&lt;br/&gt;ratingAvg: Double&lt;br/&gt;ratingCount: Int32\&quot;]\n        HA[\&quot;address: Embedded Object&lt;br/&gt;street: String&lt;br/&gt;postalCode: String&lt;br/&gt;country: String\&quot;]\n        HM[\&quot;amenities: Array of Strings&lt;br/&gt;Maximum 30 elements\&quot;]\n        HR[\&quot;recentReviews: Array of Objects&lt;br/&gt;reviewId: ObjectId&lt;br/&gt;rating: Int32&lt;br/&gt;comment: String&lt;br/&gt;createdAt: Date&lt;br/&gt;Maximum 5 elements\&quot;]\n\n        H1 --- HA\n        H1 --- HM\n        H1 --- HR\n    end\n\n    subgraph R[\&quot;rooms collection\&quot;]\n        direction TB\n        R1[\&quot;_id: ObjectId&lt;br/&gt;hotelId: ObjectId&lt;br/&gt;roomNumber: String&lt;br/&gt;type: String&lt;br/&gt;pricePerNight: Decimal128&lt;br/&gt;capacity: Int32&lt;br/&gt;status: String\&quot;]\n        RA[\&quot;amenities: Array of Strings&lt;br/&gt;Maximum 20 elements\&quot;]\n\n        R1 --- RA\n    end\n\n    subgraph G[\&quot;guests collection\&quot;]\n        G1[\&quot;_id: ObjectId&lt;br/&gt;firstName: String&lt;br/&gt;lastName: String&lt;br/&gt;email: String&lt;br/&gt;phone: String&lt;br/&gt;createdAt: Date\&quot;]\n    end\n\n    subgraph B[\&quot;bookings collection\&quot;]\n        direction TB\n        B1[\&quot;_id: ObjectId&lt;br/&gt;guestId: ObjectId&lt;br/&gt;hotelId: ObjectId&lt;br/&gt;roomId: ObjectId&lt;br/&gt;checkIn: Date&lt;br/&gt;checkOut: Date&lt;br/&gt;totalPrice: Decimal128&lt;br/&gt;currency: String&lt;br/&gt;status: String&lt;br/&gt;createdAt: Date\&quot;]\n        BS[\&quot;snapshot: Embedded Object&lt;br/&gt;hotelName: String&lt;br/&gt;roomNumber: String&lt;br/&gt;pricePerNight: Decimal128\&quot;]\n\n        B1 --- BS\n    end\n\n    subgraph V[\&quot;reviews collection\&quot;]\n        V1[\&quot;_id: ObjectId&lt;br/&gt;hotelId: ObjectId&lt;br/&gt;guestId: ObjectId&lt;br/&gt;bookingId: ObjectId&lt;br/&gt;rating: Int32&lt;br/&gt;comment: String&lt;br/&gt;createdAt: Date\&quot;]\n    end\n\n    H1 -.-&gt;|\&quot;1:N rooms\&quot;| R1\n    R1 -.-&gt;|\&quot;1:N bookings\&quot;| B1\n    G1 -.-&gt;|\&quot;1:N bookings\&quot;| B1\n    H1 -.-&gt;|\&quot;1:N bookings\&quot;| B1\n    H1 -.-&gt;|\&quot;1:N reviews\&quot;| V1\n    G1 -.-&gt;|\&quot;1:N reviews\&quot;| V1\n    B1 -.-&gt;|\&quot;1:0..1 review\&quot;| V1\n\n    classDef collection fill:#e8f0fe,stroke:#64748b,color:#111827\n    classDef embedded fill:#dcfce7,stroke:#16a34a,color:#14532d\n\n    class H1,R1,G1,B1,V1 collection\n    class HA,HM,HR,RA,BS embedded\n\n    style H fill:#f8fafc,stroke:#64748b\n    style R fill:#f8fafc,stroke:#64748b\n    style G fill:#f8fafc,stroke:#64748b\n    style B fill:#f8fafc,stroke:#64748b\n    style V fill:#f8fafc,stroke:#64748b\n&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="fqFnhpEx6bou56zhWJWW-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="reviews collection" mermaidId="n:V" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="reviews collection" id="fqFnhpEx6bou56zhWJWW-2">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-1" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="339" width="200" x="1821" y="443" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="_id: ObjectId&#xa;hotelId: ObjectId&#xa;guestId: ObjectId&#xa;bookingId: ObjectId&#xa;rating: Int32&#xa;comment: String&#xa;createdAt: Date" mermaidId="n:V1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="_id: ObjectId&#xa;hotelId: ObjectId&#xa;guestId: ObjectId&#xa;bookingId: ObjectId&#xa;rating: Int32&#xa;comment: String&#xa;createdAt: Date" id="fqFnhpEx6bou56zhWJWW-3">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-2" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="264" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="bookings collection" mermaidId="n:B" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="bookings collection" id="fqFnhpEx6bou56zhWJWW-4">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-1" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="441" width="412" x="1213" y="312" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="_id: ObjectId&#xa;guestId: ObjectId&#xa;hotelId: ObjectId&#xa;roomId: ObjectId&#xa;checkIn: Date&#xa;checkOut: Date&#xa;totalPrice: Decimal128&#xa;currency: String&#xa;status: String&#xa;createdAt: Date" mermaidId="n:B1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="_id: ObjectId&#xa;guestId: ObjectId&#xa;hotelId: ObjectId&#xa;roomId: ObjectId&#xa;checkIn: Date&#xa;checkOut: Date&#xa;totalPrice: Decimal128&#xa;currency: String&#xa;status: String&#xa;createdAt: Date" id="fqFnhpEx6bou56zhWJWW-5">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-4" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="360" width="152" x="24" y="57" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="snapshot: Embedded Object&#xa;hotelName: String&#xa;roomNumber: String&#xa;pricePerNight: Decimal128" mermaidId="n:BS" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="snapshot: Embedded Object&#xa;hotelName: String&#xa;roomNumber: String&#xa;pricePerNight: Decimal128" id="fqFnhpEx6bou56zhWJWW-6">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-4" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="240" width="152" x="236" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:B1-&gt;BS#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.34;entryX=0;entryY=0.5;" mermaidBaseValue="" id="fqFnhpEx6bou56zhWJWW-7">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-4" source="fqFnhpEx6bou56zhWJWW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.34;entryX=0;entryY=0.5;fontSize=12;startSize=8;endSize=8;" target="fqFnhpEx6bou56zhWJWW-6">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="206" y="181" />
+                <mxPoint x="206" y="171" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="guests collection" mermaidId="n:G" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="guests collection" id="fqFnhpEx6bou56zhWJWW-8">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-1" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="267" width="200" x="822" y="658" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="_id: ObjectId&#xa;firstName: String&#xa;lastName: String&#xa;email: String&#xa;phone: String&#xa;createdAt: Date" mermaidId="n:G1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="_id: ObjectId&#xa;firstName: String&#xa;lastName: String&#xa;email: String&#xa;phone: String&#xa;createdAt: Date" id="fqFnhpEx6bou56zhWJWW-9">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-8" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="192" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="rooms collection" mermaidId="n:R" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="rooms collection" id="fqFnhpEx6bou56zhWJWW-10">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-1" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="339" width="376" x="646" y="199" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="_id: ObjectId&#xa;hotelId: ObjectId&#xa;roomNumber: String&#xa;type: String&#xa;pricePerNight: Decimal128&#xa;capacity: Int32&#xa;status: String" mermaidId="n:R1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="_id: ObjectId&#xa;hotelId: ObjectId&#xa;roomNumber: String&#xa;type: String&#xa;pricePerNight: Decimal128&#xa;capacity: Int32&#xa;status: String" id="fqFnhpEx6bou56zhWJWW-11">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-10" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="264" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="amenities: Array of Strings&#xa;Maximum 20 elements" mermaidId="n:RA" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="amenities: Array of Strings&#xa;Maximum 20 elements" id="fqFnhpEx6bou56zhWJWW-12">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-10" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="120" width="152" x="200" y="82" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:R1-&gt;RA#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.35;entryX=0;entryY=0.51;" mermaidBaseValue="" id="fqFnhpEx6bou56zhWJWW-13">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-10" source="fqFnhpEx6bou56zhWJWW-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.35;entryX=0;entryY=0.51;fontSize=12;startSize=8;endSize=8;" target="fqFnhpEx6bou56zhWJWW-12">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="hotels collection" mermaidId="n:H" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="hotels collection" id="fqFnhpEx6bou56zhWJWW-14">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-1" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="744" width="424" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="_id: ObjectId&#xa;name: String&#xa;city: String&#xa;description: String&#xa;ratingAvg: Double&#xa;ratingCount: Int32" mermaidId="n:H1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="_id: ObjectId&#xa;name: String&#xa;city: String&#xa;description: String&#xa;ratingAvg: Double&#xa;ratingCount: Int32" id="fqFnhpEx6bou56zhWJWW-15">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-14" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8f0fe;strokeColor=#64748b;fontColor=#111827;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="240" width="152" x="24" y="315" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="address: Embedded Object&#xa;street: String&#xa;postalCode: String&#xa;country: String" mermaidId="n:HA" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="address: Embedded Object&#xa;street: String&#xa;postalCode: String&#xa;country: String" id="fqFnhpEx6bou56zhWJWW-16">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-14" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="192" width="152" x="248" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="amenities: Array of Strings&#xa;Maximum 30 elements" mermaidId="n:HM" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="amenities: Array of Strings&#xa;Maximum 30 elements" id="fqFnhpEx6bou56zhWJWW-17">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-14" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="120" width="152" x="248" y="293" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="recentReviews: Array of Objects&#xa;reviewId: ObjectId&#xa;rating: Int32&#xa;comment: String&#xa;createdAt: Date&#xa;Maximum 5 elements" mermaidId="n:HR" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="recentReviews: Array of Objects&#xa;reviewId: ObjectId&#xa;rating: Int32&#xa;comment: String&#xa;createdAt: Date&#xa;Maximum 5 elements" id="fqFnhpEx6bou56zhWJWW-18">
+          <mxCell parent="fqFnhpEx6bou56zhWJWW-14" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#14532d;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;" vertex="1">
+            <mxGeometry height="240" width="152" x="248" y="480" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:H1-&gt;HA#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.18;entryX=0;entryY=0.5;" mermaidBaseValue="" id="fqFnhpEx6bou56zhWJWW-19">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-14" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.18;entryX=0;entryY=0.5;fontSize=12;startSize=8;endSize=8;" target="fqFnhpEx6bou56zhWJWW-16">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="206" y="357" />
+                <mxPoint x="206" y="147" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:H1-&gt;HM#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.31;entryX=0;entryY=0.5;" mermaidBaseValue="" id="fqFnhpEx6bou56zhWJWW-20">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-14" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.31;entryX=0;entryY=0.5;fontSize=12;startSize=8;endSize=8;" target="fqFnhpEx6bou56zhWJWW-17">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="218" y="388" />
+                <mxPoint x="218" y="353" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:H1-&gt;HR#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.83;entryX=0;entryY=0.5;" mermaidBaseValue="" id="fqFnhpEx6bou56zhWJWW-21">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-14" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#334155;exitX=1;exitY=0.83;entryX=0;entryY=0.5;fontSize=12;startSize=8;endSize=8;" target="fqFnhpEx6bou56zhWJWW-18">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="206" y="513" />
+                <mxPoint x="206" y="600" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N rooms" mermaidId="e:H1-&gt;R1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.57;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" mermaidBaseValue="1:N rooms" id="fqFnhpEx6bou56zhWJWW-22">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.57;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-11">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="464" y="481" />
+                <mxPoint x="504" y="481" />
+                <mxPoint x="504" y="382" />
+                <mxPoint x="636" y="382" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N bookings" mermaidId="e:R1-&gt;B1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.65;entryX=0;entryY=0.26;targetPerimeterSpacing=4;" mermaidBaseValue="1:N bookings" id="fqFnhpEx6bou56zhWJWW-23">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.65;entryX=0;entryY=0.26;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-5">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1032" y="422" />
+                <mxPoint x="1183" y="422" />
+                <mxPoint x="1183" y="464" />
+                <mxPoint x="1203" y="464" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N bookings" mermaidId="e:G1-&gt;B1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.35;entryX=0;entryY=0.73;targetPerimeterSpacing=4;" mermaidBaseValue="1:N bookings" id="fqFnhpEx6bou56zhWJWW-24">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.35;entryX=0;entryY=0.73;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-5">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1032" y="776" />
+                <mxPoint x="1183" y="776" />
+                <mxPoint x="1183" y="633" />
+                <mxPoint x="1203" y="633" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N bookings" mermaidId="e:H1-&gt;B1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.7;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" mermaidBaseValue="1:N bookings" id="fqFnhpEx6bou56zhWJWW-25">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.7;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-5">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="464" y="512" />
+                <mxPoint x="484" y="512" />
+                <mxPoint x="484" y="591" />
+                <mxPoint x="560" y="591" />
+                <mxPoint x="1118" y="591" />
+                <mxPoint x="1183" y="591" />
+                <mxPoint x="1183" y="549" />
+                <mxPoint x="1203" y="549" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N reviews" mermaidId="e:H1-&gt;V1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.44;entryX=0;entryY=0.27;targetPerimeterSpacing=4;" mermaidBaseValue="1:N reviews" id="fqFnhpEx6bou56zhWJWW-26">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.44;entryX=0;entryY=0.27;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="236" y="450" />
+                <mxPoint x="236" y="455" />
+                <mxPoint x="464" y="455" />
+                <mxPoint x="484" y="455" />
+                <mxPoint x="484" y="178" />
+                <mxPoint x="560" y="178" />
+                <mxPoint x="834" y="178" />
+                <mxPoint x="1419" y="178" />
+                <mxPoint x="1723" y="178" />
+                <mxPoint x="1791" y="178" />
+                <mxPoint x="1791" y="565" />
+                <mxPoint x="1811" y="565" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:N reviews" mermaidId="e:G1-&gt;V1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.64;entryX=0;entryY=0.73;targetPerimeterSpacing=4;" mermaidBaseValue="1:N reviews" id="fqFnhpEx6bou56zhWJWW-27">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.64;entryX=0;entryY=0.73;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1032" y="833" />
+                <mxPoint x="1052" y="833" />
+                <mxPoint x="1052" y="821" />
+                <mxPoint x="1118" y="821" />
+                <mxPoint x="1723" y="821" />
+                <mxPoint x="1791" y="821" />
+                <mxPoint x="1791" y="686" />
+                <mxPoint x="1811" y="686" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="1:0..1 review" mermaidId="e:B1-&gt;V1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.66;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" mermaidBaseValue="1:0..1 review" id="fqFnhpEx6bou56zhWJWW-28">
+          <mxCell edge="1" parent="fqFnhpEx6bou56zhWJWW-1" source="fqFnhpEx6bou56zhWJWW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;dashed=1;dashPattern=2 2;fixDash=1;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#334155;html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=#111827;exitX=1;exitY=0.66;entryX=0;entryY=0.5;targetPerimeterSpacing=4;" target="fqFnhpEx6bou56zhWJWW-3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1635" y="605" />
+                <mxPoint x="1791" y="605" />
+                <mxPoint x="1791" y="626" />
+                <mxPoint x="1811" y="626" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
