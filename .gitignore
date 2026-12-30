@@ -1,2 +1,4 @@
-
-docs/a3/*.md
+node_modules/
+.env
+docs/a3/*.md.bak
+docs/midterm/evidence/
