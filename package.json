@@ -1,0 +1,17 @@
+{
+  "name": "hotel-booking-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Topic 8: MongoDB Hotel Booking Platform",
+  "scripts": {
+    "generate": "node data/generate_data.js",
+    "read": "node --env-file=.env app/read.js",
+    "write": "node --env-file=.env app/write.js"
+  },
+  "dependencies": {
+    "mongodb": "8.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
