@@ -1,0 +1,2424 @@
+[
+  {
+    "_id": {
+      "$oid": "010000000000000000000001"
+    },
+    "name": "Astana Grand Hotel",
+    "city": "Astana",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "10 Example Street",
+      "postalCode": "010000",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.7777777777777777"
+    },
+    "ratingCount": {
+      "$numberInt": "18"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000050"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-12-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000074"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-12-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-08T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000056"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-10-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000026"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-10-20T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000002"
+    },
+    "name": "Almaty Grand Hotel",
+    "city": "Almaty",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "11 Example Street",
+      "postalCode": "010001",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.857142857142857"
+    },
+    "ratingCount": {
+      "$numberInt": "7"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a2"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000084"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-08-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004d"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-07-24T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000081"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-07-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000002"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-06-21T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000003"
+    },
+    "name": "Shymkent Grand Hotel",
+    "city": "Shymkent",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "12 Example Street",
+      "postalCode": "010002",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.5"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c4"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-12-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c5"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-11-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000068"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-19T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000052"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-11-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000096"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-10-15T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000004"
+    },
+    "name": "Karaganda Grand Hotel",
+    "city": "Karaganda",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "13 Example Street",
+      "postalCode": "010003",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.6153846153846154"
+    },
+    "ratingCount": {
+      "$numberInt": "13"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004e"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000088"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-10-30T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000043"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-10-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000079"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-10-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000005"
+    },
+    "name": "Aktau Grand Hotel",
+    "city": "Aktau",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "14 Example Street",
+      "postalCode": "010004",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.444444444444445"
+    },
+    "ratingCount": {
+      "$numberInt": "9"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ba"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b0"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c8"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000029"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-24T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000031"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-09-03T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000006"
+    },
+    "name": "Turkistan Grand Hotel",
+    "city": "Turkistan",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "15 Example Street",
+      "postalCode": "010005",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.625"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005f"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-10-24T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000091"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-09-04T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b7"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-06-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000021"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-05-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000037"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-03-28T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000007"
+    },
+    "name": "Astana Garden Hotel",
+    "city": "Astana",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "16 Example Street",
+      "postalCode": "010006",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.3"
+    },
+    "ratingCount": {
+      "$numberInt": "10"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000009b"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-12-16T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-12-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000018"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-12-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000053"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000009"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-11T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000008"
+    },
+    "name": "Almaty Garden Hotel",
+    "city": "Almaty",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "17 Example Street",
+      "postalCode": "010007",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.875"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000064"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-11-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000087"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-10-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008c"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-08-26T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000013"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-06-16T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001b"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-05-20T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000009"
+    },
+    "name": "Shymkent Garden Hotel",
+    "city": "Shymkent",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "18 Example Street",
+      "postalCode": "010008",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "5"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000083"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-12-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000078"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-10-25T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005d"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-05-22T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000a"
+    },
+    "name": "Karaganda Garden Hotel",
+    "city": "Karaganda",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "19 Example Street",
+      "postalCode": "010009",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "2.6666666666666665"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001e"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000000b"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-03-30T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c2"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-03-07T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000b"
+    },
+    "name": "Aktau Garden Hotel",
+    "city": "Aktau",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "20 Example Street",
+      "postalCode": "010010",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.857142857142857"
+    },
+    "ratingCount": {
+      "$numberInt": "7"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000035"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-12-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000061"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bc"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-10-25T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a5"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-08-16T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000071"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-04-04T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000c"
+    },
+    "name": "Turkistan Garden Hotel",
+    "city": "Turkistan",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "21 Example Street",
+      "postalCode": "010011",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.75"
+    },
+    "ratingCount": {
+      "$numberInt": "8"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a1"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-10-09T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000025"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-09T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c7"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-07-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004f"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-04-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002f"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-04-20T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000d"
+    },
+    "name": "Astana Steppe Hotel",
+    "city": "Astana",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "22 Example Street",
+      "postalCode": "010012",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.2"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000af"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-12-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000098"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b5"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a9"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-09-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000003d"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-05-06T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000e"
+    },
+    "name": "Almaty Steppe Hotel",
+    "city": "Almaty",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "23 Example Street",
+      "postalCode": "010013",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.142857142857143"
+    },
+    "ratingCount": {
+      "$numberInt": "7"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002a"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007b"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-11-01T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000009d"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-09-19T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000093"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-07-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006a"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-05-03T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000000f"
+    },
+    "name": "Shymkent Steppe Hotel",
+    "city": "Shymkent",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "24 Example Street",
+      "postalCode": "010014",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.2"
+    },
+    "ratingCount": {
+      "$numberInt": "10"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000051"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-12-04T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005b"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-11-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a4"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-08-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000008b"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-07-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000082"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-06-08T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000010"
+    },
+    "name": "Karaganda Steppe Hotel",
+    "city": "Karaganda",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "25 Example Street",
+      "postalCode": "010015",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "5"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-12-21T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bb"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-10-16T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000003e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-05-25T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-03-18T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000011"
+    },
+    "name": "Aktau Steppe Hotel",
+    "city": "Aktau",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "26 Example Street",
+      "postalCode": "010016",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "5"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005e"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-10-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000045"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-06-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b9"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-04-24T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bf"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-03-14T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000012"
+    },
+    "name": "Turkistan Steppe Hotel",
+    "city": "Turkistan",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "27 Example Street",
+      "postalCode": "010017",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.5"
+    },
+    "ratingCount": {
+      "$numberInt": "6"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000044"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-10-05T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000006"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-08-08T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000023"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-02-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000010"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-02-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000049"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-01-26T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000013"
+    },
+    "name": "Astana Skyline Hotel",
+    "city": "Astana",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "28 Example Street",
+      "postalCode": "010018",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4"
+    },
+    "ratingCount": {
+      "$numberInt": "6"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000063"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000007"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-05-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000006b"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-02-05T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c0"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-02-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000047"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-01-22T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000014"
+    },
+    "name": "Almaty Skyline Hotel",
+    "city": "Almaty",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "29 Example Street",
+      "postalCode": "010019",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.571428571428571"
+    },
+    "ratingCount": {
+      "$numberInt": "7"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000089"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-10-31T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000041"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-10-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000028"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-13T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000001d"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ab"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-08-12T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000015"
+    },
+    "name": "Shymkent Skyline Hotel",
+    "city": "Shymkent",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "30 Example Street",
+      "postalCode": "010020",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.25"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000003c"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000014"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-09-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c1"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-08-03T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000092"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-06-12T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000016"
+    },
+    "name": "Karaganda Skyline Hotel",
+    "city": "Karaganda",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "31 Example Street",
+      "postalCode": "010021",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.8333333333333335"
+    },
+    "ratingCount": {
+      "$numberInt": "6"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000be"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-10-11T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000011"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-10-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000c6"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-09-21T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007f"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-03-17T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000009e"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-02-12T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000017"
+    },
+    "name": "Aktau Skyline Hotel",
+    "city": "Aktau",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "32 Example Street",
+      "postalCode": "010022",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.5714285714285716"
+    },
+    "ratingCount": {
+      "$numberInt": "7"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000002c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-11-21T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a7"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-10-23T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000032"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-09-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000066"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-06-02T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000004"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-02-17T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000018"
+    },
+    "name": "Turkistan Skyline Hotel",
+    "city": "Turkistan",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "33 Example Street",
+      "postalCode": "010023",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.111111111111111"
+    },
+    "ratingCount": {
+      "$numberInt": "9"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000005c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-11-29T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000034"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007a"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-11-09T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b1"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-08-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b6"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-07-08T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "010000000000000000000019"
+    },
+    "name": "Astana Central Hotel",
+    "city": "Astana",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "34 Example Street",
+      "postalCode": "010024",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4"
+    },
+    "ratingCount": {
+      "$numberInt": "2"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000077"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-09-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000099"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-08-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001a"
+    },
+    "name": "Almaty Central Hotel",
+    "city": "Almaty",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "35 Example Street",
+      "postalCode": "010025",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.4"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000004a"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-12-14T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000ac"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-12-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000bd"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-04-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000097"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-04-15T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000020"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-04-13T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001b"
+    },
+    "name": "Shymkent Central Hotel",
+    "city": "Shymkent",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "36 Example Street",
+      "postalCode": "010026",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a0"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-10T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000a6"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-06-22T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000007c"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-06-06T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000054"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-01-13T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001c"
+    },
+    "name": "Karaganda Central Hotel",
+    "city": "Karaganda",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "37 Example Street",
+      "postalCode": "010027",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Pool",
+      "Restaurant"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4"
+    },
+    "ratingCount": {
+      "$numberInt": "5"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000001"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-11-19T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000069"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-09-25T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000086"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-06-20T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b3"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-04-28T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000aa"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-02-10T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001d"
+    },
+    "name": "Aktau Central Hotel",
+    "city": "Aktau",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "38 Example Street",
+      "postalCode": "010028",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "4.666666666666667"
+    },
+    "ratingCount": {
+      "$numberInt": "3"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "0500000000000000000000b8"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-08-18T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000095"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Clean and comfortable room.",
+        "createdAt": {
+          "$date": "2026-04-09T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000003"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-02-12T00:00:00.000Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "01000000000000000000001e"
+    },
+    "name": "Turkistan Central Hotel",
+    "city": "Turkistan",
+    "description": "Synthetic hotel profile for the coursework dataset.",
+    "address": {
+      "street": "39 Example Street",
+      "postalCode": "010029",
+      "country": "Kazakhstan"
+    },
+    "amenities": [
+      "Wi-Fi",
+      "Parking",
+      "Breakfast"
+    ],
+    "ratingAvg": {
+      "$numberDouble": "3.5"
+    },
+    "ratingCount": {
+      "$numberInt": "4"
+    },
+    "recentReviews": [
+      {
+        "reviewId": {
+          "$oid": "05000000000000000000003f"
+        },
+        "rating": {
+          "$numberInt": "2"
+        },
+        "comment": "Convenient check-in.",
+        "createdAt": {
+          "$date": "2026-09-27T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000094"
+        },
+        "rating": {
+          "$numberInt": "3"
+        },
+        "comment": "Good location.",
+        "createdAt": {
+          "$date": "2026-09-12T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000090"
+        },
+        "rating": {
+          "$numberInt": "4"
+        },
+        "comment": "Friendly service.",
+        "createdAt": {
+          "$date": "2026-09-07T00:00:00.000Z"
+        }
+      },
+      {
+        "reviewId": {
+          "$oid": "050000000000000000000019"
+        },
+        "rating": {
+          "$numberInt": "5"
+        },
+        "comment": "Quiet stay.",
+        "createdAt": {
+          "$date": "2026-07-02T00:00:00.000Z"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,5502 @@
+[
+  {
+    "_id": {
+      "$oid": "020000000000000000000001"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000002"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000003"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000004"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000005"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000006"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000007"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000008"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000009"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000b"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000c"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000d"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000e"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000f"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000010"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000011"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000012"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000013"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000014"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "39000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000015"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000016"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000017"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000018"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000019"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001b"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001c"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001d"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001e"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "101",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "21000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "21000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000020"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000021"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000022"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000023"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "21000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000024"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000025"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000026"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000027"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000028"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000029"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002b"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002c"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002d"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000002f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000030"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000031"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000032"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000033"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000034"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000035"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000036"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000037"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000038"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000039"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003b"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003c"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "102",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "43000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "45000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000003f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000040"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "52000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000041"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "42000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000042"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "56000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000043"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "41000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000044"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "44000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000045"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "49000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000046"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "48000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000047"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000048"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000049"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "44000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "54000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004b"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "52000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "40000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "50000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000004f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "56000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000050"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "43000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000051"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "45000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000052"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "46000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000053"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "56000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000054"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000055"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "54000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000056"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "52000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000057"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "51000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000058"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "53000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000059"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "42000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005a"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "103",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005b"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000005f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000060"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000061"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000062"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000063"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000064"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000065"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000066"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000067"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000068"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000069"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006a"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006b"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000006f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000070"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000071"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000072"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000073"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000074"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000075"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000076"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000077"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000078"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "104",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000079"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007a"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007b"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000007f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000080"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000081"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000082"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000083"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000084"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000085"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000086"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000087"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000088"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000089"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008a"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008b"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "39000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000008f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000090"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000091"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000092"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000093"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000094"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "21000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000095"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000096"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "105",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000097"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000098"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000099"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009a"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009b"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009c"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009d"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009e"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000009f"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a1"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a2"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a3"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a4"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a5"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000a9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000aa"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "31000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ab"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ac"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ad"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "37000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ae"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000af"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b1"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b2"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "30000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b3"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "21000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b4"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "106",
+    "type": "deluxe",
+    "pricePerNight": {
+      "$numberDecimal": "34000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b5"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "43000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "54000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "53000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000b9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ba"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "54000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000bb"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "49000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000bc"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "48000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000bd"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "52000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000be"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "43000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000bf"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "50000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c1"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c2"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "51000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c3"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "50000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c4"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "46000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c5"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "40000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "53000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "54000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000c9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "51000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ca"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "55000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000cb"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "52000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000cc"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "42000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000cd"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "40000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ce"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "44000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000cf"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "39000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d1"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "40000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d2"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "107",
+    "type": "suite",
+    "pricePerNight": {
+      "$numberDecimal": "43000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d3"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d4"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d5"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000d9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000da"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000db"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "39000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000dc"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "33000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000dd"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000b"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000de"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000c"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000df"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000d"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000e"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "25000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e1"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000f"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "38000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e2"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000010"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e3"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000011"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "20000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e4"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000012"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e5"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000013"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000014"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000015"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "39000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000016"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000e9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000017"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "35000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ea"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000018"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000eb"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000019"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "27000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ec"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001a"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ed"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001b"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "24000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ee"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001c"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "26000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000ef"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001d"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f0"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000001e"
+    },
+    "roomNumber": "108",
+    "type": "family",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "4"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f1"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000001"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "29000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f2"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000002"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "22000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f3"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000003"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f4"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000004"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "18000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f5"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000005"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f6"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000006"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "19000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f7"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000007"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "36000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f8"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000008"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "28000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "maintenance",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000f9"
+    },
+    "hotelId": {
+      "$oid": "010000000000000000000009"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "23000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "inactive",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "0200000000000000000000fa"
+    },
+    "hotelId": {
+      "$oid": "01000000000000000000000a"
+    },
+    "roomNumber": "109",
+    "type": "standard",
+    "pricePerNight": {
+      "$numberDecimal": "32000.00"
+    },
+    "capacity": {
+      "$numberInt": "2"
+    },
+    "status": "active",
+    "amenities": [
+      "Wi-Fi",
+      "TV",
+      "Private Bathroom"
+    ]
+  }
+]
